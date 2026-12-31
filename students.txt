@@ -1,9 +1,10 @@
-
-Arjun,Maths,85,Science,90,English,78
-Sneha,Maths,92,Science,88,English,95
-Rohan,Maths,65,Science,70,English,72
-Meera,Maths,30,Science,40,English,35
-Mary-Jane,Maths,95,Science,91,English,89
-Raj,Maths,23,Science,32,English,29
-Rahul123,Maths,80,Science,75,English,78
-Karan,Maths,85,Science,90,Maths,75
+# Name,Maths,Physics,Chemistry,English,Computer
+Asha,88,92,79,85,90
+Ravi,67,72,58,61,70
+Meena,95,98,91,94,97
+Arjun,90,85,35,88,92
+Priya,74,81,69,77,83
+Sneha,35,42,38,30,41
+Karan,45,abc,50,55,60
+Divya,78,81,105,69,74
+Imran,56,49,62
